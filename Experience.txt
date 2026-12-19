@@ -1,0 +1,590 @@
+<script>(function(){var m=document.querySelector('meta[name="viewport"]');if(!m){m=document.createElement('meta');m.name='viewport';document.head.appendChild(m)}m.content='width=device-width, initial-scale=1';})();</script>
+<style>@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500;1,600;1,700&display=swap');
+body:has(#pst-experience) .wp-block-post-title,body:has(#pst-experience) .wp-block-post-featured-image{display:none!important}body:has(#pst-experience) :is(main,.entry-content,.wp-block-post-content,.wp-block-html,main .wp-block-group):has(#pst-experience){max-width:none!important;margin:0!important;padding:0!important;width:auto!important}body:has(#pst-experience){margin:0!important;overflow-x:hidden}#pst-experience{width:100%;max-width:none;margin:0;padding:0;background:#0a0a0a;color:#fffaeb;font:400 16px/1.55 Montserrat,sans-serif;--gold:#ffcc3f;--orange:#ff9a3f;isolation:isolate}#pst-experience *{box-sizing:border-box}#pst-experience a{text-decoration:none;color:inherit}#pst-experience h1,#pst-experience h2,#pst-experience h3,#pst-experience p{margin:0;font-family:Montserrat,sans-serif}#pst-experience em{font-family:'Playfair Display',serif;font-weight:500;color:var(--gold)}#pst-experience button{font:inherit;cursor:pointer}#pst-experience .shared-header{position:sticky;top:0;z-index:1000;background:#0b0b0c}#pst-experience .pst-root{position:relative;width:1728px;margin:0 auto;zoom:var(--shared-scale,1);line-height:normal;font-family:Montserrat,sans-serif;text-align:left}#pst-experience .pst-root [style*="width:"]{position:absolute;box-sizing:border-box;margin:0;padding:0;display:block}#pst-experience .pst-root .pst-t{font-family:Montserrat,sans-serif;font-weight:400;line-height:normal;overflow:visible;word-break:normal;text-align:left}#pst-experience .pst-root .pst-t span{position:static}#pst-experience .pst-root i.pst-st,#pst-experience .pst-root i.pst-img{position:absolute;display:block;pointer-events:none}#pst-experience .pst-root i.pst-img{inset:0;background-repeat:no-repeat}#pst-experience .pst-root svg{overflow:visible}#pst-experience .pst-root .pst-nav,#pst-experience .pst-root .pst-bar,#pst-experience .shared-footer .pst-root>div{position:relative!important}#pst-experience .pst-root .pst-btn{border-radius:0!important;transition:filter .2s}#pst-experience .pst-root .pst-btn:hover{filter:brightness(1.12)}#pst-experience .pst-root .pst-tl:hover{color:#ff9a3f!important}#pst-experience .pst-root .pst-ddw{cursor:pointer}#pst-experience .pst-root .pst-dd{position:absolute;left:-18px;top:100%;margin-top:18px;display:flex;flex-direction:column;min-width:240px;background:#0a0a0a;border:1px solid #ffffff33;padding:8px;opacity:0;visibility:hidden;z-index:20}#pst-experience .pst-root .pst-dd:before{content:'';position:absolute;left:0;right:0;top:-20px;height:20px}#pst-experience .pst-root .pst-ddw:hover .pst-dd,#pst-experience .pst-root .pst-ddw:focus-within .pst-dd{opacity:1;visibility:visible}#pst-experience .pst-root .pst-dd a{display:block;position:static;padding:11px 14px;font-size:15px;color:white;white-space:nowrap}#pst-experience .pst-root .pst-dd a:hover{color:#ffcc3f;background:#ffffff10}
+#pst-experience .hero{position:relative;min-height: min(100vh,1080px);display:flex;align-items:flex-end;background-position:27.7% 38.8%;background-size:cover}#pst-experience .hero:before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#0a0a0a 0%,#0a0a0ab3 23%,transparent 62%)}#pst-experience .hero-copy{position:relative;width:min(1600px,90%);margin:0 auto;padding:0 0 80px}#pst-experience .hero h1{font-size:clamp(32px,3.4vw,64px);font-weight:500;letter-spacing:-.04em;line-height:1.2;color:white}#pst-experience .hero p{max-width:1023px;font-size:clamp(16px,1.25vw,23px);line-height:1.5;margin-top:24px;color:#fffaeb}#pst-experience .content-width{width:min(1600px,90%);margin:0 auto}#pst-experience .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:80px 0 100px}#pst-experience .stat{border:1px solid #ffffff33;border-radius:20px;background:#151515;text-align:center;padding:28px 20px}#pst-experience .stat strong{display:block;font-weight:500;font-size:clamp(28px,3vw,48px);color:var(--gold);line-height:1.2;margin-bottom:12px}#pst-experience .stat span{font-size:16px}#pst-experience .events{padding:40px 0 100px}#pst-experience .events h2{font-size:clamp(32px,3.2vw,56px);font-weight:500;letter-spacing:-.035em;margin-bottom:54px;color:white}#pst-experience .event-card{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);border:1px solid #fffaeb33;border-radius:24px;background:#151515;overflow:hidden;margin-bottom:64px;align-items:stretch;min-height:580px}#pst-experience .event-card.reverse{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}#pst-experience .reverse .event-media{grid-column:1;grid-row:1}#pst-experience .reverse .event-copy{grid-column:2;grid-row:1}#pst-experience .event-copy{padding:clamp(24px,3.2vw,52px);display:flex;flex-direction:column;gap:18px;min-width:0}#pst-experience .event-tag{align-self:flex-start;background:#ffcc3f20;color:var(--gold);padding:6px 15px;border-radius:24px;font-size:14px;font-weight:500}#pst-experience .event-copy h3{color:var(--gold);font-weight:500;font-size:clamp(25px,2.2vw,38px);line-height:1.2;letter-spacing:-.02em}#pst-experience .event-copy p{font-size:clamp(14px,1vw,17px);line-height:1.6;color:#e5e1da;overflow-wrap:anywhere}#pst-experience .event-group{display:flex;flex-direction:column;gap:9px;min-width:0}#pst-experience .event-group.prize{background:linear-gradient(90deg,#ffcc3f33,#ff9a3f33);padding:24px;border-radius:16px;gap:14px}#pst-experience .event-group.logos{flex-direction:row;flex-wrap:wrap;align-items:center;gap:18px}#pst-experience .event-group.logos img,#pst-experience .event-brand img{width:auto;max-width:110px;max-height:38px;object-fit:contain}#pst-experience .event-brand img{max-width:220px;max-height:44px}#pst-experience .event-brand:empty{display:none}#pst-experience .event-media{position:relative;margin:12px;min-height:350px;border-radius:14px;overflow:hidden;background:#111}#pst-experience .event-media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#pst-experience .play-video{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;background:#0a0a0add;color:#fff;border:0;border-radius:50%;font-size:26px}#pst-experience .video-dialog{background:#111;border:1px solid #555;padding:12px;width:min(900px,95vw);color:white}#pst-experience .video-dialog::backdrop{background:#000c}#pst-experience .video-dialog video{width:100%;max-height:80vh}#pst-experience .close-video{display:block;margin-left:auto;background:none;color:white;border:0;font-size:28px}#pst-experience .mobile-nav,#pst-experience .mobile-footer{display:none}
+@media(max-width:1023px){#pst-experience .desktop-header,#pst-experience .desktop-footer{display:none}#pst-experience .mobile-nav{display:flex;align-items:center;justify-content:space-between;padding:12px 5%;gap:12px}#pst-experience .mobile-logo{width:150px;height:38px;overflow:hidden;position:relative}#pst-experience .mobile-logo .pst-root{zoom:.78;width:190px;margin:0}#pst-experience .mobile-logo .pst-root>div{left:0!important;top:0!important}#pst-experience .mobile-nav details summary{cursor:pointer;list-style:none;color:white;font-size:22px}#pst-experience .mobile-nav details nav{position:absolute;top:62px;left:0;right:0;padding:20px 5%;background:#0b0b0c;display:grid;gap:14px;max-height:75vh;overflow:auto}#pst-experience .mobile-nav .apply{background:linear-gradient(90deg,#ffcc3f,#ff9a3f);padding:10px 12px;color:#0b0b0c;font-size:13px;font-weight:600;white-space:nowrap}#pst-experience .hero{min-height:75vh}#pst-experience .hero-copy{padding-bottom:48px}#pst-experience .stats{grid-template-columns:repeat(2,minmax(0,1fr));padding:40px 0}#pst-experience .events{padding:30px 0 50px}#pst-experience .events h2{margin-bottom:24px}#pst-experience .event-card,#pst-experience .event-card.reverse{grid-template-columns:1fr;margin-bottom:28px;min-height:0}#pst-experience .reverse .event-copy,#pst-experience .reverse .event-media{grid-column:auto;grid-row:auto}#pst-experience .event-media{min-height:0;aspect-ratio:4/3}#pst-experience .mobile-footer{display:block;border-top:3px solid #ffcc3f;padding:36px 5%;background:#0a0a0a}#pst-experience .mobile-footer .footlinks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0;font-size:13px}#pst-experience .mobile-footer p{font-size:13px;color:#ccc;margin:12px 0}}
+</style>
+<style id="pst-event-content-layout-fix">
+#pst-experience .event-copy.layout-ref{gap:22px}
+#pst-experience .layout-ref .event-tag{padding:7px 20px;border:1px solid #0a0a0a;background:linear-gradient(90deg,#ffcc3f33,#ff9a3f33);color:#ffcc3f}
+#pst-experience .layout-ref .event-group.event-details{gap:8px}
+#pst-experience .layout-ref .event-label{font-weight:600;color:#fffaeb}
+#pst-experience .layout-ref .event-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;align-items:start}
+#pst-experience .layout-ref .event-meta p{color:#fffaeb}
+#pst-experience .layout-ref .event-chips{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;align-items:center}
+#pst-experience .layout-ref .event-chips>.event-group{display:flex;flex:none;min-width:0;border:1px solid #ffffff33;border-radius:999px;padding:7px 15px;background:#151515}
+#pst-experience .layout-ref .event-chips p{font-size:clamp(11px,.76vw,14px);line-height:1.4;color:#e5e1da;overflow-wrap:normal}
+#pst-experience .layout-ref .event-group.prize{gap:16px;padding:22px;border-radius:20px}
+#pst-experience .layout-ref .event-group.partner{gap:14px}
+#pst-experience .layout-ref .event-group.logos{gap:24px}
+#pst-experience .layout-ref .event-group.logos img{max-width:132px;max-height:48px}
+@media(max-width:600px){#pst-experience .event-copy.layout-ref{gap:18px}#pst-experience .layout-ref .event-meta{grid-template-columns:1fr;gap:8px}#pst-experience .layout-ref .event-chips>.event-group{padding:6px 12px}#pst-experience .layout-ref .event-group.prize{padding:18px}}
+</style><style id="pst-white-section-square-blocks">
+/* White outer canvas only; retain original dark card interiors. */
+#pst-experience{background:#fff}
+#pst-experience .events h2{color:#0b0b0c}
+#pst-experience .stat,#pst-experience .event-card,#pst-experience .event-media,#pst-experience .event-tag,#pst-experience .event-group.prize,#pst-experience .layout-ref .event-chips>.event-group{border-radius:0!important}
+#pst-experience .shared-footer{background:#0a0a0a}
+</style>
+<style>
+/* Homepage mobile design reference; desktop untouched. */
+#pst-experience .reference-mobile{display:none}
+@media(max-width:1023px){
+#pst-experience .mobile-nav,#pst-experience .mobile-footer{display:none!important}
+#pst-experience .reference-mobile{display:block;color:#fffaeb;background:#0b0b0c}
+#pst-experience .shared-header{top:0;z-index:1000}
+#pst-experience .reference-mobile .x-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px;padding:8px 16px;font-size:11px;font-weight:500;line-height:1.35;color:#fff}
+#pst-experience .reference-mobile .x-bar a{color:#ffcc3f;font-weight:700;white-space:nowrap}
+#pst-experience .reference-mobile .x-hdr{display:flex;position:relative;align-items:center;gap:10px;height:76px;padding:0 20px;border-bottom:1px solid #ffffff14;background:#0b0b0c}
+#pst-experience .reference-mobile .m-logo{position:relative;display:block;width:151px;height:35px;margin-right:auto;flex:none}
+#pst-experience .reference-mobile .m-logo [style*="width:"]{position:absolute;display:block;margin:0;padding:0}
+#pst-experience .reference-mobile .m-logo>div{left:0!important;top:0!important;zoom:.8}
+#pst-experience .reference-mobile .m-logo p:empty{display:none}
+#pst-experience .reference-mobile .x-apply{display:flex;align-items:center;justify-content:center;min-height:40px;padding:0 18px;background:#ffcc3f;color:#0b0b0c;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;flex:none;border-radius:0}
+#pst-experience .reference-mobile .m-burger{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;width:40px;height:40px;flex:none;padding:0;background:transparent;border:1px solid white;border-radius:0}
+#pst-experience .reference-mobile .m-burger i{display:block;width:18px;height:2px;background:white}
+#pst-experience .reference-mobile .m-menu{display:none;position:absolute;top:100%;left:0;right:0;background:#0b0b0c;padding:6px 20px 22px;max-height:calc(100dvh - 130px);overflow:auto;box-shadow:0 12px 24px #0006}
+#pst-experience .reference-mobile .m-open .m-menu{display:flex;flex-direction:column}
+#pst-experience .reference-mobile .m-menu a{font-size:16px;padding:11px 0;border-bottom:1px solid #ffffff14;color:#fff}
+#pst-experience .content-width,#pst-experience .hero-copy{width:calc(100% - 40px);max-width:680px}
+#pst-experience .hero h1{font-size:clamp(30px,7.2vw,44px);font-weight:400;line-height:1.12}
+#pst-experience .hero p{font-size:14px;line-height:1.6}
+#pst-experience .stats{padding:32px 0 42px;gap:12px}
+#pst-experience .events{padding:20px 0 48px}
+#pst-experience .events h2{font-size:32px;font-weight:400;line-height:1.12;margin-bottom:24px}
+#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:20px;gap:16px}
+#pst-experience .event-copy h3{font-size:26px;font-weight:500}
+#pst-experience .event-media{margin:0 10px 10px;aspect-ratio:4/3}
+#pst-experience .pst-scholarship-inner{padding:40px 20px;align-items:stretch;text-align:center}
+#pst-experience .pst-scholarship a{width:100%;border-radius:0;min-height:48px}
+#pst-experience .reference-mobile .x-stripe{display:flex;height:8px}
+#pst-experience .reference-mobile .x-stripe i{flex:1}
+#pst-experience .reference-mobile .x-foot{background:#0a0a0a;color:#f6f0e8;padding:48px 0 40px}
+#pst-experience .reference-mobile .x-w{width:100%;max-width:680px;margin:auto;padding:0 20px;display:flex;flex-direction:column;gap:32px}
+#pst-experience .reference-mobile .x-fcol{display:flex;flex-direction:column;gap:16px}
+#pst-experience .reference-mobile .x-fh{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:15px;color:#f6f0e8;margin-bottom:4px}
+#pst-experience .reference-mobile .x-fcol a,#pst-experience .reference-mobile .x-faddr{display:flex;align-items:center;gap:8px;font-size:16px;line-height:1.4;color:#f6f0e899;margin-bottom:6px;overflow-wrap:anywhere}
+#pst-experience .reference-mobile .x-ur{width:20px;height:20px;flex:none}
+#pst-experience .reference-mobile .x-foot svg{max-width:100%}
+#pst-experience .reference-mobile .x-legal{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;line-height:24px;color:#f6f0e899}
+#pst-experience .reference-mobile .x-copy{font-size:13px;line-height:24px}
+}
+@media(max-width:380px){#pst-experience .reference-mobile .x-hdr{padding:0 14px;gap:8px}#pst-experience .reference-mobile .m-logo{width:125px;height:30px}#pst-experience .reference-mobile .m-logo>div{zoom:.65}#pst-experience .reference-mobile .x-apply{padding:0 12px}#pst-experience .content-width,#pst-experience .hero-copy{width:calc(100% - 32px)}#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:16px}}
+</style><style id="pst-video-button-refinement">
+#pst-experience .event-media .play-video{position:absolute;top:auto;left:auto;right:20px;bottom:20px;transform:none;width:44px;height:44px;padding:0;border:0;border-radius:0!important;background:#ffcc3f;color:#0b0b0c;display:grid;place-items:center;font-size:16px;line-height:1;z-index:2;box-shadow:none}
+#pst-experience .event-media .play-video:hover{background:#ffd65e}
+#pst-experience .event-media .play-video:focus-visible{outline:2px solid white;outline-offset:3px}
+#pst-experience .video-dialog{box-sizing:border-box;max-width:95vw;max-height:95dvh;overflow:auto;margin:auto;border-radius:0!important}
+#pst-experience .video-dialog video{display:block;width:100%;height:auto;max-height:78dvh;object-fit:contain;background:#000}
+#pst-experience .video-error{font-size:14px;color:white;padding:10px;overflow-wrap:anywhere}
+@media(max-width:1023px){#pst-experience .event-media .play-video{right:12px;bottom:12px}}
+</style>
+
+
+<style id="experience-inline-video">
+#pst-experience .event-media .event-inline-video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;z-index:5;display:block}
+#pst-experience .event-media.is-inline-playing>.play-video{display:none!important}
+#pst-experience .event-media .inline-video-error{position:absolute;bottom:0;left:0;right:0;background:#151515;color:#fff;padding:8px;font-size:12px;z-index:6;text-align:center;pointer-events:none}
+</style>
+<div id="pst-experience"><section class="hero" style="background-image:url('https://framerusercontent.com/images/oqY5Nni7EMU4PzLYry6DJsyDI.webp?width=2000&amp;height=1333')"><div class="hero-copy"><h1>Where the real <em>learning</em> <span class="hero-last-word">happens.</span></h1><p>Hackathons, conferences, workshops, and cultural fests – built around one idea:<br/> the best way to learn is to be in the room where things are being built.</p></div></section><div class="content-width"><section class="stats" id="experience-highlights"><div class="stat"><strong>3,000+</strong><span>Industry professionals on campus</span></div><div class="stat"><strong>20+</strong><span>Events hosted</span></div><div class="stat"><strong>1,200+</strong><span>Participants at the biggest Tech Hackathon</span></div><div class="stat"><strong>$25,000</strong><span>Worth of prizes won</span></div></section><section class="events" id="experience-events"><h2>Flagship <em>Events</em></h2><article class="event-card"><div class="event-copy"><span class="event-tag">Hackathon · 370 Participants</span><h3>VibeCon</h3><p class="event-desc">A 30-hour, invite-only builder competition designed to identify the top 300 builders in India. From 370+ participants, only the most skilled earned their place in the final Battle Grid, a two-day, high-stakes build sprint.</p><div class="event-group"><p>What happened:</p><p>VibeCon redefined the traditional hackathon by selecting participants through proof of skill rather than applications. Over 30 hours, top builders competed in a high-intensity environment, solving real-world problems and shipping products under pressure, alongside some of the country’s most ambitious builders and leading AI ecosystem partners.</p></div><div class="event-group prize"><p>1st place: $5,000 + Interview opportunity with Y Combinator</p><p>2nd place: $3,000</p><p>3rd place: $2,000</p></div><div class="event-group partner"><p>Partner</p><div class="event-group logos"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/05ZenX17z9qU5Xdky4IMYAslxo.png?width=2921&amp;height=628"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/CotJje7ABh85yyt6hNTbkSjmIAA.png?width=612&amp;height=345"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/Mp4E4OFoUIAwk4aeLe7NCXzFGx0.png?width=468&amp;height=160"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/kvn1f4JX9xXv2CyfhLvfrv6taU.png?width=820&amp;height=228"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/AjrzcOqtAenqw9fpq3YhNQOQh54.png?width=557&amp;height=161"/></div><div class="event-group logos"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/nMxVA34aoTZ1ISi3XKmcGeOp80U.png?width=690&amp;height=362"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/O7pP5lHX72VN9CurQRagslH4zbg.png?width=600&amp;height=359"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/8wnZnbNtjMVMV6CldeYpvb8wo6E.png?width=864&amp;height=284"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/45TkKwyyfNES3pg3UvZcW2Kpvkg.png?width=534&amp;height=218"/></div></div></div><div class="event-media"><img alt="VibeCon" decoding="async" loading="lazy" src="https://framerusercontent.com/images/FAp84X35qoEhfZWWD6R8hf6GlMA.webp?width=420&amp;height=560"/><button aria-label="Play VibeCon video" class="play-video" data-video="https://wp.polariscampus.com/wp-content/uploads/2026/11/300-Builders.-24-Hours.-One-Crazy-Day-at-Polaris-_-Inside-VibeCon-at-Polaris-_-Day-1_720p.mp4" type="button"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1L11 7L1 13Z" fill="currentColor"/></svg></button></div></article><article class="event-card reverse"><div class="event-copy"><span class="event-tag">Hackathon · 400 participants</span><h3>Lyzr Agentathon</h3><p class="event-desc">A high-intensity, 6-hour build sprint where 400 builders came together to design, deploy, and scale full-stack agentic systems in a single afternoon. The goal: eliminate the gap between idea and execution, and ship real, working applications at speed.</p><div class="event-group"><p>What happened:</p><p>Teams built and deployed production-ready applications in just 6 hours using agentic workflows and vibe coding, focusing on ideas, business logic, and user experience over syntax. Participants rapidly validated concepts, launched live products, and collaborated alongside CXOs, AI consultants, and dev shop leaders exploring the future of agentic automation.</p></div><div class="event-group prize"><p>1st place: ₹1,00,000 cash prize</p><p>2nd place: ₹60,000 cash prize</p><p>3rd place: ₹40,000 cash prize</p></div><div class="event-group partner"><p>Partner</p><div class="event-group logos"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/DQ6vugK6uK4wF2GBvRSxaDLSUY.png?width=571&amp;height=152"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/RmLxA84k7eOeHIfWT4J8mlEI.png?width=1600&amp;height=487"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/snx2Lfi5Vs0WooPG6gbd1PJynE.png?width=314&amp;height=161"/></div><div class="event-group logos"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/RY0QLImDlOjTyymJMLnS46Bk4I.png?width=690&amp;height=362"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/GKs9y0MQXUkOWAFi2L5P1WNhW4I.png?width=1024&amp;height=608"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/mnTitUB280DCHWysVLtxRMg8bSY.png?width=500&amp;height=258"/></div></div></div><div class="event-media"><img alt="Lyzr Agentathon" decoding="async" loading="lazy" src="https://framerusercontent.com/images/8aMz98Z0LlJr6DvySDs4hTWno.png?width=2000&amp;height=1304"/></div></article><article class="event-card"><div class="event-copy layout-ref"><span class="event-tag">Conference · 600+ attendees</span><h3>OpenAI AI Engineers Day</h3><p class="event-desc">A curated one-day conference for AI engineers, technical founders, and developers building real-world AI systems. A room full of people shipping production AI – and OpenAI engineers in the building.</p><div class="event-group event-details"><p class="event-label">What happened:</p><p>Technical talks and keynotes from OpenAI and senior builders across Accenture, Adobe, Airbnb, ElevenLabs, Goldman Sachs, Google, Jio, LinkedIn, Meesho, and Microsoft. Hands-on build hours with OpenAI engineers Gabriel Chua and Priya Shah. A pitch arena where selected startups presented directly to OpenAI and other experts.</p></div><div class="event-group event-meta"><p><strong>Attendees:</strong> 600+</p><p><strong>Format:</strong> Conference, Build Arena</p></div><div class="event-group"><p class="event-label">Focus areas:</p><div class="event-group event-chips"><div class="event-group"><p>Voice agents</p></div><div class="event-group"><p>Multimodal systems</p></div><div class="event-group"><p>Coding agents</p></div><div class="event-group"><p>Agent orchestration</p></div><div class="event-group"><p>Multi-agent workflows</p></div></div></div><div class="event-group partner"><p class="event-label">Partner</p><div class="event-group logos"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/Mp4E4OFoUIAwk4aeLe7NCXzFGx0.png?width=468&amp;height=160"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/IydLejxqG1iXTea6i9wrPSKYl0Q.png?width=388&amp;height=160"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/b9w5pkyH9yklkiXtzzQIlMIglA.png?width=468&amp;height=160"/></img></img></div></div></div><div class="event-media"><img alt="OpenAI AI Engineers Day" decoding="async" loading="lazy" src="https://framerusercontent.com/images/10tENgDaBRiKNNyPxsqlspDE46c.webp?width=1000&amp;height=652"/><button aria-label="Play OpenAI AI Engineers Day video" class="play-video" data-video="https://wp.polariscampus.com/wp-content/uploads/2026/11/OpenAI-x-Polaris-AI-Engineers-Day-in-Bangalore.mp4" type="button"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1L11 7L1 13Z" fill="currentColor"/></svg></button></div></article><article class="event-card reverse"><div class="event-copy layout-ref"><span class="event-tag">Hackathon · 1,200+ participants</span><h3>Replit Vibeathon</h3><p class="event-desc">Asia’s biggest offline tech hackathon – and Replit’s debut India event, co-hosted with Polaris as their first Indian partner.</p><div class="event-group event-details"><p class="event-label">What happened:</p><p>Replit, the US-based industry leader in user-led software creation, and Polaris hosted their first-ever India vibe coding 36 hr hackathonhackathon – the largest of its kind globally at that point.</p></div><div class="event-group event-meta"><p><strong>Participants:</strong> 1,200+</p><p><strong>Format:</strong> 36 Hour Hackathon, Keynote Sessions</p></div><div class="event-group prize"><p><strong>1st place:</strong> $5,000 Replit credits · Trip to San Fransico or Rs. 1 Lakh in Cash</p><p><strong>2nd place:</strong> $3,000 Replit credits · PS 5 or Rs. 30K in Cash</p><p><strong>3rd place:</strong> $2,000 Replit credits · Amazon Vouchers or Rs. 20K in Cash</p></div><div class="event-group"><p class="event-label">Focus areas</p><div class="event-group event-chips"><div class="event-group"><p>Voice agents</p></div><div class="event-group"><p>Multimodal systems</p></div><div class="event-group"><p>Coding agents</p></div><div class="event-group"><p>Agent orchestration</p></div><div class="event-group"><p>Multi-agent workflows</p></div></div></div><div class="event-group partner"><p class="event-label">Partner</p><div class="event-group logos"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/7q3ZL6u9srzAIsKlERwan6WbE.png?width=800&amp;height=189"/></div></div></div><div class="event-media"><img alt="Replit Vibeathon" decoding="async" loading="lazy" src="https://framerusercontent.com/images/LBnOBPlpS8NTdfDP2G9ri7c3s1c.webp?width=2000&amp;height=1333"/><button aria-label="Play Replit Vibeathon video" class="play-video" data-video="https://wp.polariscampus.com/wp-content/uploads/2026/11/This-Was-INSANE%E2%80%A6-Asias-Biggest-Vibeathon-at-Polaris-School-of-Technology.mp4" type="button"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1L11 7L1 13Z" fill="currentColor"/></svg></button></div></article><article class="event-card"><div class="event-copy"><span class="event-tag">Hackathon · 200 hand-picked builders</span><h3>Emergent VIBEhack</h3><p class="event-desc">A two-day vibe-coding sprint where 150 hand-picked builders – product managers, designers, marketers, developers, founders – came together to ship real products from scratch. No coding experience required. Real products required.</p><div class="event-group"><p>What happened:</p><p>Teams built working products over two days with mentorship from Entrepreneurs First and Emergent. OpenAI provided $25,000 in credits for winning teams. 1st place was fast-tracked to EF's Spring 2026 founder selection cohort – skipping ahead in one of the world's most selective founder programs.</p></div><div class="event-group prize"><p>1st place: Fast-tracked EF Spring 2026 invitation · $12,500 OpenAI credits ·ChatGPT Pro (1 year)</p><p>2nd place: $7,500 OpenAI credits · ChatGPT Pro (1 year)</p><p>3rd place: $5,000 OpenAI credits · ChatGPT Pro (1 year)</p></div><div class="event-group partner"><p>Partner</p><div class="event-group logos"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/Mp4E4OFoUIAwk4aeLe7NCXzFGx0.png?width=468&amp;height=160"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/ZqaUmygF3qCttcDOt42D8l25o.png?width=664&amp;height=324"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/Kcwunh0Zpngr7mw0VzHvHCN8s.png?width=690&amp;height=362"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/nMxVA34aoTZ1ISi3XKmcGeOp80U.png?width=690&amp;height=362"/><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/eMJjWOHsFAutVCeTAw4fNhFC4QI.png?width=1208&amp;height=634"/></div></div></div><div class="event-media"><img alt="Emergent VIBEhack" decoding="async" loading="lazy" src="https://framerusercontent.com/images/iTa5oj75wtsTznreA8ngsvn5n0I.webp?width=1000&amp;height=667"/><button aria-label="Play Emergent VIBEhack video" class="play-video" data-video="https://wp.polariscampus.com/wp-content/uploads/2026/11/This-Hackathon-Had-Coders-From-Age-7-to-63-%F0%9F%98%B2-Polaris-Vibehack.mp4" type="button"><svg aria-hidden="true" height="14" viewbox="0 0 12 14" width="12"><path d="M1 1L11 7L1 13Z" fill="currentColor"></path></svg></button></div></article><article class="event-card reverse"><div class="event-copy layout-ref"><span class="event-tag">Hackathon · 120 participants</span><h3>MLH Hackathon</h3><p class="event-desc">A Major League Hacking-powered hackathon bringing together college students and working professionals for a full day of building, mentorship, and demos across 5 tracks.</p><div class="event-group event-details"><p class="event-label event-label">What happened</p><p>120 participants across innovation, medical, hardware, education, and blockchain tracks. Mentorship rounds, mid-evaluations, and final demos with MLH experts and industry professionals.</p></div><div class="event-group event-meta"><p><strong>Participants:</strong> 120</p><p><strong>Format:</strong> Hackathon</p></div><div class="event-group"><p class="event-label">Focus areas</p><div class="event-group event-chips"><div class="event-group"><p>Innovation</p></div><div class="event-group"><p>Medical</p></div><div class="event-group"><p>Hardware</p></div><div class="event-group"><p>Education</p></div><div class="event-group"><p>Blockchain</p></div></div></div><div class="event-group prize"><p><strong>Winning project</strong><br/><strong><i>Team VOK</i></strong> An AI-powered Clinical Prescription Assistant that records doctor-patient conversations, uses Deepgram for transcription and Google Gemini to generate</p></div><div class="event-group partner"><p class="event-label">Partner</p><div class="event-group logos"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/0mPaYnvxIU7CDtpMeYl2schAsc.png?width=690&amp;height=362"/></div></div></div><div class="event-media"><img alt="MLH Hackathon" decoding="async" loading="lazy" src="https://framerusercontent.com/images/ASyfWtYFTyQiElh6Y4RukuMFK0.webp?width=1000&amp;height=667"/></div></article><article class="event-card"><div class="event-copy layout-ref"><span class="event-tag">Orientation Tech Fest · 3 days</span><h3>Constellation</h3><p class="event-desc">Polaris’s first-ever orientation – reimagined as a 3-day tech-cultural fest. Not a series of boring speeches. A full-immersion introduction to everything Polaris is.</p><div class="event-group event-details"><p class="event-label event-label">What happened</p><p>Industry sessions from 10+ leaders including Varun Modi (startup building), Sajith Pai (how Gen Zs raise capital), IRS Ravi Kapoor (tech in government), Rohit Verma (journey to MAANG), Anant Roongta (VFX and Bollywood), Jitesh Luthra (AI startups in Silicon Valley), and more. Arcade and video games, a PST-sponsored after-party, stand-up comedy, and socialising activities across 3 days.</p></div><div class="event-group event-meta"><p><strong>Participants:</strong> 700</p><p><strong>Speakers:</strong> 10+ industry leaders</p></div><div class="event-group"><p class="event-label">Format</p><div class="event-group event-chips"><div class="event-group"><p>Sessions</p></div><div class="event-group"><p>Games</p></div><div class="event-group"><p>Comedy</p></div><div class="event-group"><p>After-party</p></div></div></div></div><div class="event-media"><img alt="Constellation" decoding="async" loading="lazy" src="https://framerusercontent.com/images/o1DenmDgQeNL1YmL0RMvehBLM.webp?width=1000&amp;height=1040"/><button aria-label="Play Constellation video" class="play-video" data-video="https://wp.polariscampus.com/wp-content/uploads/2026/11/Polaris-Constellation-Week-%E2%80%94-2025-Highlight-Video-Class-of-2029.mp4" type="button"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1L11 7L1 13Z" fill="currentColor"/></svg></button></div></article><article class="event-card reverse"><div class="event-copy layout-ref"><span class="event-tag">Hackathon · 300 participants</span><h3>AI Hack Day</h3><p class="event-desc">A no-code AI hackathon – open to anyone who can think, build, or create using AI. No coding skills required.</p><div class="event-group event-details"><p class="event-label event-label">What happened</p><p>300 participants – founders, designers, creators, freelancers, and tech enthusiasts – building real apps using AI with zero coding. Top 3 submissions competed for MacBook Air M4, Mac Mini M4, and PlayStation 5.</p></div><div class="event-group event-meta"><p><strong>Participants:</strong> 300</p><p><strong>Format:</strong> No-code AI app building</p></div><div class="event-group partner"><p class="event-label">Partner</p><div class="event-group logos"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/dAm4MRMTOtQvJorKxdPUiAA3U.png?width=690&amp;height=257"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/AspSTLgBQB1JOyY0ztVCJPq0YL8.png?width=655&amp;height=141"/></img></div></div></div><div class="event-media"><img alt="AI Hack Day" decoding="async" loading="lazy" src="https://framerusercontent.com/images/cQmpR41jO9HpCcZb3g59V2jg2Uw.webp?width=1000&amp;height=715"/><button aria-label="Play AI Hack Day video" class="play-video" data-video="https://wp.polariscampus.com/wp-content/uploads/2026/11/AI-Hackathon-at-Polaris-School-of-Technology-Ft.-Ishaan-Sharma.mp4" type="button"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1L11 7L1 13Z" fill="currentColor"/></svg></button></div></article><article class="event-card"><div class="event-copy layout-ref"><span class="event-tag">Hackathon · 80+ participants</span><h3>Synthax Hackathon</h3><p class="event-desc">A 24-hour hackathon for school students (Grades 6-12) – in partnership with HackCulture. Polaris’s way of reaching the next generation of builders before they’ve even applied.</p><div class="event-group event-details"><p class="event-label event-label">What happened</p><p>80+ students from across Bengaluru. 15+ mentors. Projects across AI, sustainability, robotics, EdTech, and more. GitHub Campus Expert Himak Varshney ran a live session for young builders. Parents and teachers visited the campus, explored facilities, and took brochures home.</p></div><div class="event-group"><div class="event-group event-meta"><p><strong>Participants:</strong> 80+ school students</p><p><strong>Mentors:</strong> 15+</p></div></div><div class="event-group"><p class="event-label">Tracks</p><div class="event-group event-chips"><div class="event-group"><p>AI</p></div><div class="event-group"><p>Sustainability</p></div><div class="event-group"><p>Robotics</p></div><div class="event-group"><p>EdTech</p></div><div class="event-group"><p>Multi-agent workflows</p></div></div></div><div class="event-group partner"><p class="event-label">Partner</p><div class="event-group logos"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/RY0QLImDlOjTyymJMLnS46Bk4I.png?width=690&amp;height=362"><img alt="Partner logo" decoding="async" loading="lazy" src="https://framerusercontent.com/images/dL2h2q3nIszGoOFekks0PWIxlUw.png?width=651&amp;height=91"/></img></div></div></div><div class="event-media"><img alt="Synthax Hackathon" decoding="async" loading="lazy" src="https://framerusercontent.com/images/pKmBJdBIS5zFELV5Fvr7suYsU7I.webp?width=1000&amp;height=916"/></div></article></section></div><style>
+#pst-experience .pst-scholarship{padding:0;margin:0;background:#0a0a0a;border-top:1px solid #222;border-bottom:1px solid #222;min-height:clamp(216px,15vw,320px);display:flex;align-items:center;background-image:linear-gradient(rgba(10,10,10,.7),rgba(10,10,10,.7)),url('https://storage.googleapis.com/polaris-website-framer/Website%20Images/blue%20kids%20orig.avif');background-size:cover;background-position:center}
+#pst-experience .pst-scholarship-inner{width:100%;max-width:1920px;margin:0 auto;padding:clamp(32px,4.4vw,84px) 5.1%;display:flex;align-items:center;justify-content:space-between;gap:40px}
+#pst-experience .pst-scholarship p{font-size:clamp(25px,2.5vw,48px);font-weight:500;line-height:1.3;letter-spacing:.035em;color:#fff;flex:1;min-width:0}
+#pst-experience .pst-scholarship em{font-family:'Playfair Display',serif;font-weight:600;font-style:italic;color:#ffba20}
+#pst-experience .pst-scholarship a{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;min-width:clamp(155px,10.8vw,206px);padding:16px 30px;border:1px solid rgba(255,250,235,.6);border-radius:88px;background:linear-gradient(90deg,#ffcc3f,#ee9511);color:#000;font-size:clamp(16px,1.1vw,21px);font-weight:600;white-space:nowrap;transition:filter .2s}
+#pst-experience .pst-scholarship a:hover{filter:brightness(1.08)}
+@media(max-width:760px){#pst-experience .pst-scholarship-inner{flex-direction:column;align-items:flex-start;gap:22px;padding:36px 6%}#pst-experience .pst-scholarship p{font-size:26px;letter-spacing:0}#pst-experience .pst-scholarship a{min-width:150px;padding:12px 24px}}
+</style>
+<style>
+/* Mobile-only refinements; desktop rules remain untouched. */
+@media (max-width:1023px){
+#pst-experience .shared-header{overflow:visible}
+#pst-experience .mobile-nav{position:relative;padding:10px 4%;gap:8px;min-height:64px}
+#pst-experience .mobile-logo{flex:0 0 150px}
+#pst-experience .mobile-nav .apply{margin-left:auto;display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px}
+#pst-experience .mobile-nav details{flex:0 0 44px}
+#pst-experience .mobile-nav details summary{display:grid;place-items:center;width:44px;height:44px;line-height:1}
+#pst-experience .mobile-nav details summary::-webkit-details-marker{display:none}
+#pst-experience .mobile-nav details:not([open]) nav{display:none}
+#pst-experience .mobile-nav details nav{top:100%;max-height:calc(100dvh - 80px);gap:0;overscroll-behavior:contain;box-shadow:0 8px 16px #0004}
+#pst-experience .mobile-nav nav a{padding:12px 0;border-bottom:1px solid #ffffff20;font-size:14px;line-height:1.4}
+#pst-experience .hero{min-height:clamp(440px,72svh,720px);background-position:40% center}
+#pst-experience .hero-copy{width:92%;padding-bottom:36px}
+#pst-experience .hero h1{font-size:clamp(30px,5.5vw,46px);line-height:1.18}
+#pst-experience .hero p{font-size:15px;line-height:1.55;margin-top:16px}
+#pst-experience .content-width{width:92%}
+#pst-experience .stats{gap:12px;padding:28px 0 36px;align-items:stretch}
+#pst-experience .stat{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;padding:20px 10px;min-height:130px}
+#pst-experience .stat strong{font-size:clamp(25px,5.8vw,42px);margin-bottom:8px;white-space:nowrap;letter-spacing:-.035em}
+#pst-experience .stat span{font-size:clamp(12px,2.4vw,15px);line-height:1.45;overflow-wrap:anywhere}
+#pst-experience .events{padding:12px 0 40px}
+#pst-experience .events h2{font-size:clamp(30px,5.5vw,46px);margin-bottom:22px}
+#pst-experience .event-card,#pst-experience .event-card.reverse{display:flex;flex-direction:column;gap:0;margin-bottom:24px;min-height:0}
+#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{order:0;padding:clamp(18px,4vw,32px);gap:16px}
+#pst-experience .event-copy h3{font-size:clamp(24px,4vw,34px)}
+#pst-experience .event-copy p{font-size:14px;line-height:1.6}
+#pst-experience .event-tag,#pst-experience .layout-ref .event-tag{font-size:12px;padding:6px 10px;max-width:100%;white-space:normal}
+#pst-experience .event-group.prize,#pst-experience .layout-ref .event-group.prize{padding:16px;gap:12px}
+#pst-experience .layout-ref .event-chips{gap:6px}
+#pst-experience .layout-ref .event-chips>.event-group{max-width:100%;padding:6px 9px}
+#pst-experience .layout-ref .event-chips p{font-size:12px;overflow-wrap:anywhere}
+#pst-experience .event-group.logos,#pst-experience .layout-ref .event-group.logos{gap:12px 16px}
+#pst-experience .event-group.logos img,#pst-experience .layout-ref .event-group.logos img{max-width:min(105px,42%);max-height:36px}
+#pst-experience .event-media{order:1;flex:none;width:auto;margin:0 12px 12px;aspect-ratio:4/3;min-height:0}
+#pst-experience .play-video{width:54px;height:54px;font-size:21px}
+#pst-experience .video-dialog{max-width:calc(100vw - 24px);padding:8px;margin:auto}
+#pst-experience .pst-scholarship-inner{padding:30px 5%;flex-direction:column;align-items:flex-start;gap:20px}
+#pst-experience .pst-scholarship p{font-size:clamp(23px,4vw,32px);letter-spacing:0;line-height:1.35}
+#pst-experience .pst-scholarship a{min-height:44px;padding:12px 24px}
+#pst-experience .mobile-footer{padding:30px 5%}
+#pst-experience .mobile-footer h3{font-size:20px;color:#fffaeb;line-height:1.3}
+#pst-experience .mobile-footer .footlinks{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+#pst-experience .mobile-footer a,#pst-experience .mobile-footer p{overflow-wrap:anywhere;line-height:1.55}
+}
+@media(max-width:380px){
+#pst-experience .mobile-logo{flex-basis:125px;width:125px;height:32px}
+#pst-experience .mobile-logo .pst-root{zoom:.65}
+#pst-experience .mobile-nav .apply{font-size:12px;padding:8px 9px}
+#pst-experience .stat{padding:16px 6px}
+#pst-experience .stat strong{font-size:25px}
+#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:16px}
+}
+</style>
+<section aria-label="Scholarships" class="pst-scholarship" id="experience-scholarships"><div class="pst-scholarship-inner"><p><em>Scholarships</em> worth ₹15 Crores were granted to students <em>for their academic excellence</em>.</p><a href="https://application.polariscampus.com/v2">Apply Now</a></div></section></div><script>(function(){const r=document.getElementById('pst-experience');if(!r)return;let inline=null;function stopInline(){if(!inline)return;const {player,box}=inline;inline=null;player.pause();player.removeAttribute('src');player.load();player.remove();box.classList.remove('is-inline-playing');}function playInline(b){stopInline();const box=b.closest('.event-media');if(!box)return;box.querySelector('.inline-video-error')?.remove();const player=document.createElement('video');player.className='event-inline-video';player.controls=true;player.playsInline=true;player.setAttribute('playsinline','');player.setAttribute('webkit-playsinline','');player.preload='metadata';player.setAttribute('aria-label',b.getAttribute('aria-label')||'Event video');player.src=b.dataset.video;box.appendChild(player);box.classList.add('is-inline-playing');inline={player,box};player.addEventListener('error',()=>{if(inline?.player!==player)return;stopInline();const message=document.createElement('span');message.className='inline-video-error';message.setAttribute('role','alert');message.textContent='Video could not load. Select play to try again.';box.appendChild(message);});player.addEventListener('ended',()=>{if(inline?.player===player)stopInline();});player.play().catch(()=>{});}r.querySelectorAll('.play-video[data-video]').forEach(b=>b.addEventListener('click',()=>playInline(b)));})();</script>
+<style id="experience-career-refinements">
+#pst-experience *,#pst-experience *::before,#pst-experience *::after{border-radius:0!important}
+#pst-experience .hero h1,#pst-experience .hero h1 em,#pst-experience .event-copy h3,#pst-experience .pst-scholarship p em{color:#fff!important;-webkit-text-fill-color:#fff!important}
+#pst-experience .events h2,#pst-experience .events h2 em{color:#0b0b0c!important;-webkit-text-fill-color:#0b0b0c!important}
+#pst-experience .hero p{max-width:1200px;white-space:normal;overflow-wrap:break-word;line-height:1.55}
+#pst-experience .hero p br{display:initial!important}
+#pst-experience .desktop-footer{border-top:14px solid transparent;border-image:linear-gradient(90deg,#ffcc3f 0% 25%,#ff9a3f 25% 42%,#ee9511 42% 50.5%,#992200 50.5% 76%,#ff9a3f 76% 84.5%,#ffcc3f 84.5% 100%) 1}
+#pst-experience *{scrollbar-width:none}#pst-experience *::-webkit-scrollbar{display:none;width:0;height:0}
+#pst-experience .experience-section-nav{display:none}
+#pst-experience :is(#experience-highlights,#experience-events,#experience-scholarships){scroll-margin-top:160px}
+body:has(#pst-experience) .entry-content{min-width:0!important;max-width:100%!important}
+body:has(#pst-experience) .wp-block-html:has(#pst-experience){width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+@media(max-width:1023px){
+#pst-experience .hero{min-height:clamp(380px,115vw,510px);background-position:40% center}
+#pst-experience .hero-copy{padding-bottom:24px}
+#pst-experience .hero h1{font-size:clamp(23px,6.2vw,34px);line-height:1.18}
+#pst-experience .hero p{font-size:14px;line-height:1.5}
+#pst-experience .experience-section-nav{display:flex;align-items:center;justify-content:space-around;gap:12px;padding:10px 12px;background:#0a0a0a;color:white;border-top:1px solid #ffffff22;overflow-x:auto;white-space:nowrap;font-size:12px}
+#pst-experience .pst-scholarship a{width:100%}
+}
+@media(max-width:350px){#pst-experience .reference-mobile .x-hdr{padding:0 10px;gap:6px}#pst-experience .reference-mobile .m-logo{width:120px}#pst-experience .experience-section-nav{justify-content:flex-start}}
+
+
+@media(max-width:1023px){
+#pst-experience .shared-footer .desktop-footer,#pst-experience .shared-footer .mobile-footer{display:none!important}
+#pst-experience .shared-footer .reference-mobile{display:block!important;width:100%!important;background:#0a0a0a!important}
+#pst-experience .shared-footer .x-foot{padding:24px 0 10px!important;background:#0a0a0a!important}
+#pst-experience .shared-footer .x-w{width:100%!important;max-width:none!important;padding:0 20px!important;gap:30px!important;box-sizing:border-box}
+#pst-experience .shared-footer .x-fcol{gap:19px!important;min-width:0!important}
+#pst-experience .shared-footer .x-fcol p{margin:0!important;padding:0!important}
+#pst-experience .shared-footer .x-fh{font-size:15px!important;line-height:1.25!important;font-weight:600!important;color:#f6f0e8!important}
+#pst-experience .shared-footer .x-fcol a{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;font-size:15px!important;line-height:1.3!important;margin:0!important;color:#999!important}
+#pst-experience .shared-footer .x-fcol .x-ur{width:16px!important;height:16px!important;flex:none}
+#pst-experience .shared-footer .x-faddr{display:block!important;font-size:15px!important;line-height:1.7!important;color:#999!important;margin:0!important}
+#pst-experience .shared-footer .x-faddr span{display:block!important}
+#pst-experience .shared-footer .x-fbot{border-top:1px solid #ffffff22!important;padding:23px 0 0!important;display:flex!important;flex-direction:column!important;gap:16px!important;align-items:flex-start!important}
+#pst-experience .shared-footer .x-fbot>.x-svg{width:184px!important;height:32px!important;max-width:100%!important}
+#pst-experience .shared-footer .x-legal{display:flex!important;flex-wrap:wrap!important;gap:2px 8px!important;margin:0!important;font-size:13px!important;line-height:24px!important;color:#999!important}
+#pst-experience .shared-footer .x-copy{font-size:13px!important;line-height:20px!important;margin:0!important;color:#f6f0e8!important}
+}
+
+
+#pst-experience .desktop-footer [data-soc="yt"] .career-youtube{display:flex!important;position:absolute!important;inset:0!important;align-items:center;justify-content:center;width:40px;height:40px}
+#pst-experience .career-youtube svg{display:block;width:20px;height:20px;flex:none}
+#pst-experience .career-mobile-social{display:flex!important;align-items:center;gap:12px;max-width:100%}
+#pst-experience .career-mobile-social>.x-svg{width:184px!important;height:32px!important;max-width:calc(100% - 36px)!important}
+#pst-experience .career-mobile-social .career-youtube{display:flex!important;align-items:center;justify-content:center;width:32px;height:32px;flex:none}
+#pst-experience .shared-footer .x-fcol a.career-phone-mobile{margin-top:8px!important}
+#pst-experience .desktop-header .career-home-hit,#pst-experience .desktop-footer [data-soc] .pst-soca{position:absolute!important;display:block!important;inset:0!important;width:100%!important;height:100%!important;z-index:10!important;pointer-events:auto!important;cursor:pointer;}
+#pst-experience .desktop-footer [data-soc] > p{position:absolute!important;inset:0!important;margin:0!important;padding:0!important;width:100%!important;height:100%!important;z-index:10!important;}
+#pst-experience .desktop-footer [data-soc] .career-youtube{z-index:10!important;pointer-events:auto!important;}
+#pst-experience .career-mobile-social{display:flex!important;gap:12px!important;align-items:center!important;flex-wrap:wrap;}
+#pst-experience .career-mobile-social>a{display:flex!important;width:32px!important;height:32px!important;align-items:center;justify-content:center;flex:none;pointer-events:auto!important;}
+#pst-experience .career-mobile-social>a>svg{display:block;width:20px;height:20px;pointer-events:none;}</style>
+<style id="experience-reference-typography">
+/* Reference: 1728px desktop design; mobile conversation typography. */
+#pst-experience{font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+#pst-experience .hero h1{font-size:clamp(38px,4.167vw,72px);font-weight:400;line-height:1.08;letter-spacing:-.02em}
+#pst-experience .hero p{font-size:clamp(17px,1.273vw,22px);line-height:1.5;font-weight:400;max-width:1200px}
+#pst-experience .events h2{font-size:clamp(30px,2.315vw,40px);font-weight:400;line-height:1.2;letter-spacing:-.02em}
+#pst-experience .event-copy h3{font-size:clamp(22px,1.62vw,28px);font-weight:500;line-height:1.3;letter-spacing:-.01em}
+#pst-experience .event-copy p,#pst-experience .event-label{font-size:clamp(15px,1.042vw,18px);line-height:1.55}
+#pst-experience .event-tag{font-size:14px;line-height:1.4}
+#pst-experience .layout-ref .event-chips p{font-size:13px;line-height:1.4}
+#pst-experience .stat span{font-size:16px;line-height:1.45}
+#pst-experience .stat{min-width:0}
+#pst-experience .event-card>*{min-width:0}
+#pst-experience .event-copy{overflow-wrap:break-word}
+#pst-experience .pst-scholarship p{font-size:clamp(25px,2.315vw,40px);line-height:1.3;letter-spacing:-.01em}
+/* Match reference mobile breakpoint, including landscape tablets. */
+@media(max-width:1023px){
+#pst-experience .desktop-header,#pst-experience .desktop-footer,#pst-experience .mobile-nav,#pst-experience .mobile-footer{display:none!important}
+#pst-experience .reference-mobile{display:block!important;background:#0b0b0c;color:#fffaeb}
+#pst-experience .hero{min-height:clamp(350px,105vw,510px);background-position:40% center}
+#pst-experience .hero-copy,#pst-experience .content-width{width:calc(100% - 40px);max-width:680px;margin-inline:auto}
+#pst-experience .hero-copy{padding:28px 0}
+#pst-experience .hero h1{font-size:32px;line-height:1.15;letter-spacing:-.02em}
+#pst-experience .hero p{font-size:15px;line-height:1.6;margin-top:16px}
+#pst-experience .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:32px 0 42px}
+#pst-experience .stat{padding:18px 10px;display:flex;flex-direction:column;justify-content:center;min-height:130px}
+#pst-experience .stat strong{font-size:clamp(23px,6.6vw,30px);margin-bottom:8px;white-space:nowrap}
+#pst-experience .stat span{font-size:12px;line-height:1.45;overflow-wrap:break-word}
+#pst-experience .events{padding:20px 0 48px}
+#pst-experience .events h2{font-size:26px;line-height:1.2;margin-bottom:24px}
+#pst-experience .event-card,#pst-experience .event-card.reverse{grid-template-columns:minmax(0,1fr);min-height:0;margin-bottom:24px}
+#pst-experience .reverse .event-copy,#pst-experience .reverse .event-media{grid-column:auto;grid-row:auto}
+#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:20px;gap:14px}
+#pst-experience .event-copy h3{font-size:19px;line-height:1.3;font-weight:500}
+#pst-experience .event-copy p,#pst-experience .event-label{font-size:15px;line-height:1.6}
+#pst-experience .event-tag{font-size:12px;line-height:1.4;max-width:100%;white-space:normal}
+#pst-experience .layout-ref .event-chips p{font-size:12px;line-height:1.45}
+#pst-experience .layout-ref .event-chips>.event-group{max-width:100%;white-space:normal}
+#pst-experience .event-media{min-height:0;aspect-ratio:16/10;margin:0 10px 10px}
+#pst-experience .event-group.logos img{max-width:min(110px,100%);height:auto;object-fit:contain}
+#pst-experience .pst-scholarship-inner{flex-direction:column;align-items:stretch;padding:30px 20px;gap:18px}
+#pst-experience .pst-scholarship p{font-size:24px;line-height:1.35;text-align:left}
+#pst-experience .pst-scholarship a{width:100%;font-size:13px;min-height:48px}
+#pst-experience .experience-section-nav{display:flex;justify-content:space-around;gap:10px;overflow-x:auto;white-space:nowrap;font-size:12px}
+}
+@media(max-width:380px){#pst-experience .hero-copy,#pst-experience .content-width{width:calc(100% - 32px)}#pst-experience .hero h1{font-size:28px}#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:16px}#pst-experience .reference-mobile .x-hdr{padding-inline:10px;gap:6px}}
+</style>
+
+
+<style id="experience-container-responsive">
+body:has(#pst-experience) :is(main,.entry-content,.wp-block-html):has(#pst-experience){width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important;padding:0!important;box-sizing:border-box!important;}
+#pst-experience{container:experience / inline-size;width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important;}
+@container experience (max-width:1023px){#pst-experience .desktop-header,#pst-experience .desktop-footer{display:none}#pst-experience .mobile-nav{display:flex;align-items:center;justify-content:space-between;padding:12px 5%;gap:12px}#pst-experience .mobile-logo{width:150px;height:38px;overflow:hidden;position:relative}#pst-experience .mobile-logo .pst-root{zoom:.78;width:190px;margin:0}#pst-experience .mobile-logo .pst-root>div{left:0!important;top:0!important}#pst-experience .mobile-nav details summary{cursor:pointer;list-style:none;color:white;font-size:22px}#pst-experience .mobile-nav details nav{position:absolute;top:62px;left:0;right:0;padding:20px 5%;background:#0b0b0c;display:grid;gap:14px;max-height:75vh;overflow:auto}#pst-experience .mobile-nav .apply{background:linear-gradient(90deg,#ffcc3f,#ff9a3f);padding:10px 12px;color:#0b0b0c;font-size:13px;font-weight:600;white-space:nowrap}#pst-experience .hero{min-height:75vh}#pst-experience .hero-copy{padding-bottom:48px}#pst-experience .stats{grid-template-columns:repeat(2,minmax(0,1fr));padding:40px 0}#pst-experience .events{padding:30px 0 50px}#pst-experience .events h2{margin-bottom:24px}#pst-experience .event-card,#pst-experience .event-card.reverse{grid-template-columns:1fr;margin-bottom:28px;min-height:0}#pst-experience .reverse .event-copy,#pst-experience .reverse .event-media{grid-column:auto;grid-row:auto}#pst-experience .event-media{min-height:0;aspect-ratio:4/3}#pst-experience .mobile-footer{display:block;border-top:3px solid #ffcc3f;padding:36px 5%;background:#0a0a0a}#pst-experience .mobile-footer .footlinks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0;font-size:13px}#pst-experience .mobile-footer p{font-size:13px;color:#ccc;margin:12px 0}}
+@container experience (max-width:600px){#pst-experience .event-copy.layout-ref{gap:18px}#pst-experience .layout-ref .event-meta{grid-template-columns:1fr;gap:8px}#pst-experience .layout-ref .event-chips>.event-group{padding:6px 12px}#pst-experience .layout-ref .event-group.prize{padding:18px}}
+@container experience (max-width:1023px){
+#pst-experience .mobile-nav,#pst-experience .mobile-footer{display:none!important}
+#pst-experience .reference-mobile{display:block;color:#fffaeb;background:#0b0b0c}
+#pst-experience .shared-header{top:0;z-index:1000}
+#pst-experience .reference-mobile .x-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px;padding:8px 16px;font-size:11px;font-weight:500;line-height:1.35;color:#fff}
+#pst-experience .reference-mobile .x-bar a{color:#ffcc3f;font-weight:700;white-space:nowrap}
+#pst-experience .reference-mobile .x-hdr{display:flex;position:relative;align-items:center;gap:10px;height:76px;padding:0 20px;border-bottom:1px solid #ffffff14;background:#0b0b0c}
+#pst-experience .reference-mobile .m-logo{position:relative;display:block;width:151px;height:35px;margin-right:auto;flex:none}
+#pst-experience .reference-mobile .m-logo [style*="width:"]{position:absolute;display:block;margin:0;padding:0}
+#pst-experience .reference-mobile .m-logo>div{left:0!important;top:0!important;zoom:.8}
+#pst-experience .reference-mobile .m-logo p:empty{display:none}
+#pst-experience .reference-mobile .x-apply{display:flex;align-items:center;justify-content:center;min-height:40px;padding:0 18px;background:#ffcc3f;color:#0b0b0c;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;flex:none;border-radius:0}
+#pst-experience .reference-mobile .m-burger{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;width:40px;height:40px;flex:none;padding:0;background:transparent;border:1px solid white;border-radius:0}
+#pst-experience .reference-mobile .m-burger i{display:block;width:18px;height:2px;background:white}
+#pst-experience .reference-mobile .m-menu{display:none;position:absolute;top:100%;left:0;right:0;background:#0b0b0c;padding:6px 20px 22px;max-height:calc(100dvh - 130px);overflow:auto;box-shadow:0 12px 24px #0006}
+#pst-experience .reference-mobile .m-open .m-menu{display:flex;flex-direction:column}
+#pst-experience .reference-mobile .m-menu a{font-size:16px;padding:11px 0;border-bottom:1px solid #ffffff14;color:#fff}
+#pst-experience .content-width,#pst-experience .hero-copy{width:calc(100% - 40px);max-width:680px}
+#pst-experience .hero h1{font-size:clamp(30px,7.2vw,44px);font-weight:400;line-height:1.12}
+#pst-experience .hero p{font-size:14px;line-height:1.6}
+#pst-experience .stats{padding:32px 0 42px;gap:12px}
+#pst-experience .events{padding:20px 0 48px}
+#pst-experience .events h2{font-size:32px;font-weight:400;line-height:1.12;margin-bottom:24px}
+#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:20px;gap:16px}
+#pst-experience .event-copy h3{font-size:26px;font-weight:500}
+#pst-experience .event-media{margin:0 10px 10px;aspect-ratio:4/3}
+#pst-experience .pst-scholarship-inner{padding:40px 20px;align-items:stretch;text-align:center}
+#pst-experience .pst-scholarship a{width:100%;border-radius:0;min-height:48px}
+#pst-experience .reference-mobile .x-stripe{display:flex;height:8px}
+#pst-experience .reference-mobile .x-stripe i{flex:1}
+#pst-experience .reference-mobile .x-foot{background:#0a0a0a;color:#f6f0e8;padding:48px 0 40px}
+#pst-experience .reference-mobile .x-w{width:100%;max-width:680px;margin:auto;padding:0 20px;display:flex;flex-direction:column;gap:32px}
+#pst-experience .reference-mobile .x-fcol{display:flex;flex-direction:column;gap:16px}
+#pst-experience .reference-mobile .x-fh{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:15px;color:#f6f0e8;margin-bottom:4px}
+#pst-experience .reference-mobile .x-fcol a,#pst-experience .reference-mobile .x-faddr{display:flex;align-items:center;gap:8px;font-size:16px;line-height:1.4;color:#f6f0e899;margin-bottom:6px;overflow-wrap:anywhere}
+#pst-experience .reference-mobile .x-ur{width:20px;height:20px;flex:none}
+#pst-experience .reference-mobile .x-foot svg{max-width:100%}
+#pst-experience .reference-mobile .x-legal{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;line-height:24px;color:#f6f0e899}
+#pst-experience .reference-mobile .x-copy{font-size:13px;line-height:24px}
+}
+@container experience (max-width:380px){#pst-experience .reference-mobile .x-hdr{padding:0 14px;gap:8px}#pst-experience .reference-mobile .m-logo{width:125px;height:30px}#pst-experience .reference-mobile .m-logo>div{zoom:.65}#pst-experience .reference-mobile .x-apply{padding:0 12px}#pst-experience .content-width,#pst-experience .hero-copy{width:calc(100% - 32px)}#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:16px}}
+@container experience (max-width:760px){#pst-experience .pst-scholarship-inner{flex-direction:column;align-items:flex-start;gap:22px;padding:36px 6%}#pst-experience .pst-scholarship p{font-size:26px;letter-spacing:0}#pst-experience .pst-scholarship a{min-width:150px;padding:12px 24px}}
+@container experience (max-width:1023px){
+#pst-experience .shared-header{overflow:visible}
+#pst-experience .mobile-nav{position:relative;padding:10px 4%;gap:8px;min-height:64px}
+#pst-experience .mobile-logo{flex:0 0 150px}
+#pst-experience .mobile-nav .apply{margin-left:auto;display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px}
+#pst-experience .mobile-nav details{flex:0 0 44px}
+#pst-experience .mobile-nav details summary{display:grid;place-items:center;width:44px;height:44px;line-height:1}
+#pst-experience .mobile-nav details summary::-webkit-details-marker{display:none}
+#pst-experience .mobile-nav details:not([open]) nav{display:none}
+#pst-experience .mobile-nav details nav{top:100%;max-height:calc(100dvh - 80px);gap:0;overscroll-behavior:contain;box-shadow:0 8px 16px #0004}
+#pst-experience .mobile-nav nav a{padding:12px 0;border-bottom:1px solid #ffffff20;font-size:14px;line-height:1.4}
+#pst-experience .hero{min-height:clamp(440px,72svh,720px);background-position:40% center}
+#pst-experience .hero-copy{width:92%;padding-bottom:36px}
+#pst-experience .hero h1{font-size:clamp(30px,5.5vw,46px);line-height:1.18}
+#pst-experience .hero p{font-size:15px;line-height:1.55;margin-top:16px}
+#pst-experience .content-width{width:92%}
+#pst-experience .stats{gap:12px;padding:28px 0 36px;align-items:stretch}
+#pst-experience .stat{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;padding:20px 10px;min-height:130px}
+#pst-experience .stat strong{font-size:clamp(25px,5.8vw,42px);margin-bottom:8px;white-space:nowrap;letter-spacing:-.035em}
+#pst-experience .stat span{font-size:clamp(12px,2.4vw,15px);line-height:1.45;overflow-wrap:anywhere}
+#pst-experience .events{padding:12px 0 40px}
+#pst-experience .events h2{font-size:clamp(30px,5.5vw,46px);margin-bottom:22px}
+#pst-experience .event-card,#pst-experience .event-card.reverse{display:flex;flex-direction:column;gap:0;margin-bottom:24px;min-height:0}
+#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{order:0;padding:clamp(18px,4vw,32px);gap:16px}
+#pst-experience .event-copy h3{font-size:clamp(24px,4vw,34px)}
+#pst-experience .event-copy p{font-size:14px;line-height:1.6}
+#pst-experience .event-tag,#pst-experience .layout-ref .event-tag{font-size:12px;padding:6px 10px;max-width:100%;white-space:normal}
+#pst-experience .event-group.prize,#pst-experience .layout-ref .event-group.prize{padding:16px;gap:12px}
+#pst-experience .layout-ref .event-chips{gap:6px}
+#pst-experience .layout-ref .event-chips>.event-group{max-width:100%;padding:6px 9px}
+#pst-experience .layout-ref .event-chips p{font-size:12px;overflow-wrap:anywhere}
+#pst-experience .event-group.logos,#pst-experience .layout-ref .event-group.logos{gap:12px 16px}
+#pst-experience .event-group.logos img,#pst-experience .layout-ref .event-group.logos img{max-width:min(105px,42%);max-height:36px}
+#pst-experience .event-media{order:1;flex:none;width:auto;margin:0 12px 12px;aspect-ratio:4/3;min-height:0}
+#pst-experience .play-video{width:54px;height:54px;font-size:21px}
+#pst-experience .video-dialog{max-width:calc(100vw - 24px);padding:8px;margin:auto}
+#pst-experience .pst-scholarship-inner{padding:30px 5%;flex-direction:column;align-items:flex-start;gap:20px}
+#pst-experience .pst-scholarship p{font-size:clamp(23px,4vw,32px);letter-spacing:0;line-height:1.35}
+#pst-experience .pst-scholarship a{min-height:44px;padding:12px 24px}
+#pst-experience .mobile-footer{padding:30px 5%}
+#pst-experience .mobile-footer h3{font-size:20px;color:#fffaeb;line-height:1.3}
+#pst-experience .mobile-footer .footlinks{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+#pst-experience .mobile-footer a,#pst-experience .mobile-footer p{overflow-wrap:anywhere;line-height:1.55}
+}
+@container experience (max-width:380px){
+#pst-experience .mobile-logo{flex-basis:125px;width:125px;height:32px}
+#pst-experience .mobile-logo .pst-root{zoom:.65}
+#pst-experience .mobile-nav .apply{font-size:12px;padding:8px 9px}
+#pst-experience .stat{padding:16px 6px}
+#pst-experience .stat strong{font-size:25px}
+#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:16px}
+}
+@container experience (max-width:1023px){
+#pst-experience .hero{min-height:clamp(380px,115vw,510px);background-position:40% center}
+#pst-experience .hero-copy{padding-bottom:24px}
+#pst-experience .hero h1{font-size:clamp(23px,6.2vw,34px);line-height:1.18}
+#pst-experience .hero p{font-size:14px;line-height:1.5}
+#pst-experience .experience-section-nav{display:flex;align-items:center;justify-content:space-around;gap:12px;padding:10px 12px;background:#0a0a0a;color:white;border-top:1px solid #ffffff22;overflow-x:auto;white-space:nowrap;font-size:12px}
+#pst-experience .pst-scholarship a{width:100%}
+}
+@container experience (max-width:350px){#pst-experience .reference-mobile .x-hdr{padding:0 10px;gap:6px}#pst-experience .reference-mobile .m-logo{width:120px}#pst-experience .experience-section-nav{justify-content:flex-start}}
+@container experience (max-width:1023px){
+#pst-experience .shared-footer .desktop-footer,#pst-experience .shared-footer .mobile-footer{display:none!important}
+#pst-experience .shared-footer .reference-mobile{display:block!important;width:100%!important;background:#0a0a0a!important}
+#pst-experience .shared-footer .x-foot{padding:24px 0 10px!important;background:#0a0a0a!important}
+#pst-experience .shared-footer .x-w{width:100%!important;max-width:none!important;padding:0 20px!important;gap:30px!important;box-sizing:border-box}
+#pst-experience .shared-footer .x-fcol{gap:19px!important;min-width:0!important}
+#pst-experience .shared-footer .x-fcol p{margin:0!important;padding:0!important}
+#pst-experience .shared-footer .x-fh{font-size:15px!important;line-height:1.25!important;font-weight:600!important;color:#f6f0e8!important}
+#pst-experience .shared-footer .x-fcol a{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;font-size:15px!important;line-height:1.3!important;margin:0!important;color:#999!important}
+#pst-experience .shared-footer .x-fcol .x-ur{width:16px!important;height:16px!important;flex:none}
+#pst-experience .shared-footer .x-faddr{display:block!important;font-size:15px!important;line-height:1.7!important;color:#999!important;margin:0!important}
+#pst-experience .shared-footer .x-faddr span{display:block!important}
+#pst-experience .shared-footer .x-fbot{border-top:1px solid #ffffff22!important;padding:23px 0 0!important;display:flex!important;flex-direction:column!important;gap:16px!important;align-items:flex-start!important}
+#pst-experience .shared-footer .x-fbot>.x-svg{width:184px!important;height:32px!important;max-width:100%!important}
+#pst-experience .shared-footer .x-legal{display:flex!important;flex-wrap:wrap!important;gap:2px 8px!important;margin:0!important;font-size:13px!important;line-height:24px!important;color:#999!important}
+#pst-experience .shared-footer .x-copy{font-size:13px!important;line-height:20px!important;margin:0!important;color:#f6f0e8!important}
+}
+@container experience (max-width:1023px){
+#pst-experience .desktop-header,#pst-experience .desktop-footer,#pst-experience .mobile-nav,#pst-experience .mobile-footer{display:none!important}
+#pst-experience .reference-mobile{display:block!important;background:#0b0b0c;color:#fffaeb}
+#pst-experience .hero{min-height:clamp(350px,105vw,510px);background-position:40% center}
+#pst-experience .hero-copy,#pst-experience .content-width{width:calc(100% - 40px);max-width:680px;margin-inline:auto}
+#pst-experience .hero-copy{padding:28px 0}
+#pst-experience .hero h1{font-size:32px;line-height:1.15;letter-spacing:-.02em}
+#pst-experience .hero p{font-size:15px;line-height:1.6;margin-top:16px}
+#pst-experience .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:32px 0 42px}
+#pst-experience .stat{padding:18px 10px;display:flex;flex-direction:column;justify-content:center;min-height:130px}
+#pst-experience .stat strong{font-size:clamp(23px,6.6vw,30px);margin-bottom:8px;white-space:nowrap}
+#pst-experience .stat span{font-size:12px;line-height:1.45;overflow-wrap:break-word}
+#pst-experience .events{padding:20px 0 48px}
+#pst-experience .events h2{font-size:26px;line-height:1.2;margin-bottom:24px}
+#pst-experience .event-card,#pst-experience .event-card.reverse{grid-template-columns:minmax(0,1fr);min-height:0;margin-bottom:24px}
+#pst-experience .reverse .event-copy,#pst-experience .reverse .event-media{grid-column:auto;grid-row:auto}
+#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:20px;gap:14px}
+#pst-experience .event-copy h3{font-size:19px;line-height:1.3;font-weight:500}
+#pst-experience .event-copy p,#pst-experience .event-label{font-size:15px;line-height:1.6}
+#pst-experience .event-tag{font-size:12px;line-height:1.4;max-width:100%;white-space:normal}
+#pst-experience .layout-ref .event-chips p{font-size:12px;line-height:1.45}
+#pst-experience .layout-ref .event-chips>.event-group{max-width:100%;white-space:normal}
+#pst-experience .event-media{min-height:0;aspect-ratio:16/10;margin:0 10px 10px}
+#pst-experience .event-group.logos img{max-width:min(110px,100%);height:auto;object-fit:contain}
+#pst-experience .pst-scholarship-inner{flex-direction:column;align-items:stretch;padding:30px 20px;gap:18px}
+#pst-experience .pst-scholarship p{font-size:24px;line-height:1.35;text-align:left}
+#pst-experience .pst-scholarship a{width:100%;font-size:13px;min-height:48px}
+#pst-experience .experience-section-nav{display:flex;justify-content:space-around;gap:10px;overflow-x:auto;white-space:nowrap;font-size:12px}
+}
+@container experience (max-width:380px){#pst-experience .hero-copy,#pst-experience .content-width{width:calc(100% - 32px)}#pst-experience .hero h1{font-size:28px}#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:16px}#pst-experience .reference-mobile .x-hdr{padding-inline:10px;gap:6px}}
+@container experience (max-width:1023px){
+#pst-experience .shared-header,#pst-experience .shared-footer{width:100%;min-width:0;max-width:100%}
+#pst-experience .desktop-header,#pst-experience .desktop-footer,#pst-experience .mobile-nav,#pst-experience .mobile-footer{display:none!important}
+#pst-experience .reference-mobile{display:block!important;width:100%;max-width:100%}
+#pst-experience .hero{min-height:0!important;height:auto!important;aspect-ratio:auto!important;align-items:flex-end;padding-top:clamp(180px,49cqw,340px);background-position:40% center}
+#pst-experience .hero-copy,#pst-experience .content-width{width:calc(100% - 32px)!important;max-width:680px;min-width:0;margin-inline:auto}
+#pst-experience .hero h1{font-size:clamp(26px,7cqw,32px)!important}
+#pst-experience .hero p{font-size:15px!important;line-height:1.55;max-width:100%}
+#pst-experience .stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+#pst-experience .stat strong{font-size:clamp(21px,6cqw,30px)!important}
+#pst-experience .event-card,#pst-experience .event-card.reverse{display:flex!important;flex-direction:column!important;width:100%;min-width:0;min-height:0!important}
+#pst-experience .event-copy{width:100%;min-width:0;order:0}
+#pst-experience .event-media{width:auto!important;min-width:0;min-height:0!important;aspect-ratio:16/10;order:1}
+#pst-experience .event-copy p{font-size:15px!important;overflow-wrap:break-word}
+#pst-experience .event-group.logos img{max-width:42%;height:auto}
+#pst-experience .pst-scholarship-inner{flex-direction:column!important;align-items:stretch!important;gap:18px}
+#pst-experience .pst-scholarship a{width:100%!important;min-width:0}
+#pst-experience .reference-mobile .x-hdr{height:64px;padding-inline:14px;gap:8px}
+#pst-experience .reference-mobile .m-logo{width:145px;flex:0 1 145px;min-width:105px}
+#pst-experience .reference-mobile .m-logo>div{zoom:.72}
+#pst-experience .reference-mobile .x-apply{padding-inline:12px}
+#pst-experience .experience-section-nav{display:flex!important;justify-content:space-between;gap:8px;font-size:11px;white-space:normal;text-align:center}
+#pst-experience .shared-footer .x-w{max-width:100%!important}
+}
+@container experience (max-width:360px){#pst-experience .reference-mobile .m-logo{width:115px;flex-basis:115px}#pst-experience .reference-mobile .m-logo>div{zoom:.60}#pst-experience .reference-mobile .x-hdr{padding-inline:10px}#pst-experience .event-copy,#pst-experience .event-copy.layout-ref{padding:16px}}
+</style>
+<style id="experience-mobile-image-first">
+#pst-experience .experience-section-nav{display:none!important}
+#pst-experience .event-card,#pst-experience .event-media,#pst-experience .event-group,#pst-experience .event-tag{border-radius:0!important}
+
+
+@media(max-width:1023px){
+#pst-experience .hero h1{font-size:34px!important;font-weight:400;line-height:1.13;letter-spacing:-.025em}
+#pst-experience .hero p{font-size:13px!important;line-height:1.55;margin-top:16px}
+#pst-experience .events{position:relative;isolation:isolate;padding:32px 0 40px}
+#pst-experience .events::before{content:"";position:absolute;inset:0 -16px;background:#0a0a0a;z-index:-1;box-shadow:0 0 0 100vmax #0a0a0a;clip-path:inset(0 -100vmax)}
+#pst-experience .events h2,#pst-experience .events h2 em{color:#fff!important;-webkit-text-fill-color:#fff!important}
+#pst-experience .events h2{font-size:30px!important;font-weight:500;line-height:1.15;margin-bottom:30px}
+#pst-experience .event-card,#pst-experience .event-card.reverse{display:flex!important;flex-direction:column!important;min-height:0!important;gap:0;margin-bottom:24px}
+#pst-experience .event-card .event-media{order:-1!important;grid-row:auto!important;grid-column:auto!important;margin:10px 10px 0!important;aspect-ratio:16/9;min-height:0!important;width:auto!important;flex:none}
+#pst-experience .event-card .event-copy{order:0!important;grid-row:auto!important;grid-column:auto!important;padding:16px!important;gap:14px}
+#pst-experience .event-copy h3{font-size:24px!important;line-height:1.2;font-weight:500}
+#pst-experience .event-copy p,#pst-experience .event-label{font-size:13px!important;line-height:1.45;overflow-wrap:break-word}
+#pst-experience .event-tag{font-size:11px!important;line-height:1.4}
+#pst-experience .layout-ref .event-chips p{font-size:11px!important;line-height:1.4}
+#pst-experience .play-video{width:48px;height:48px;font-size:20px}
+#pst-experience :is(#experience-highlights,#experience-events,#experience-scholarships){scroll-margin-top:110px}
+}
+@container experience (max-width:1023px){
+#pst-experience .hero h1{font-size:34px!important;font-weight:400;line-height:1.13;letter-spacing:-.025em}
+#pst-experience .hero p{font-size:13px!important;line-height:1.55;margin-top:16px}
+#pst-experience .events{position:relative;isolation:isolate;padding:32px 0 40px}
+#pst-experience .events::before{content:"";position:absolute;inset:0 -16px;background:#0a0a0a;z-index:-1;box-shadow:0 0 0 100vmax #0a0a0a;clip-path:inset(0 -100vmax)}
+#pst-experience .events h2,#pst-experience .events h2 em{color:#fff!important;-webkit-text-fill-color:#fff!important}
+#pst-experience .events h2{font-size:30px!important;font-weight:500;line-height:1.15;margin-bottom:30px}
+#pst-experience .event-card,#pst-experience .event-card.reverse{display:flex!important;flex-direction:column!important;min-height:0!important;gap:0;margin-bottom:24px}
+#pst-experience .event-card .event-media{order:-1!important;grid-row:auto!important;grid-column:auto!important;margin:10px 10px 0!important;aspect-ratio:16/9;min-height:0!important;width:auto!important;flex:none}
+#pst-experience .event-card .event-copy{order:0!important;grid-row:auto!important;grid-column:auto!important;padding:16px!important;gap:14px}
+#pst-experience .event-copy h3{font-size:24px!important;line-height:1.2;font-weight:500}
+#pst-experience .event-copy p,#pst-experience .event-label{font-size:13px!important;line-height:1.45;overflow-wrap:break-word}
+#pst-experience .event-tag{font-size:11px!important;line-height:1.4}
+#pst-experience .layout-ref .event-chips p{font-size:11px!important;line-height:1.4}
+#pst-experience .play-video{width:48px;height:48px;font-size:20px}
+#pst-experience :is(#experience-highlights,#experience-events,#experience-scholarships){scroll-margin-top:110px}
+}
+@media(max-width:350px){#pst-experience .hero h1{font-size:30px!important}}
+@container experience (max-width:350px){#pst-experience .hero h1{font-size:30px!important}}
+</style>
+<style id="experience-mobile-white-refinement">
+@media (max-width:1023px){
+
+
+#pst-experience .events::before{background:#fff;box-shadow:none;clip-path:none}
+#pst-experience .events{background:#fff}
+#pst-experience .events h2,#pst-experience .events h2 em{color:#0b0b0c!important;-webkit-text-fill-color:#0b0b0c!important}
+#pst-experience .hero p{font-size:clamp(11px,3.05vw,12px)!important;line-height:1.45;max-width:100%;text-wrap:wrap}
+#pst-experience .hero p br{display:none!important}
+}
+@container experience (max-width:1023px){
+
+
+#pst-experience .events::before{background:#fff;box-shadow:none;clip-path:none}
+#pst-experience .events{background:#fff}
+#pst-experience .events h2,#pst-experience .events h2 em{color:#0b0b0c!important;-webkit-text-fill-color:#0b0b0c!important}
+#pst-experience .hero p{font-size:clamp(11px,3.05vw,12px)!important;line-height:1.45;max-width:100%;text-wrap:wrap}
+#pst-experience .hero p br{display:none!important}
+}
+</style>
+
+
+<style id="experience-desktop-heading-spacing">
+@media (min-width:1024px){
+#pst-experience .hero h1{font-size:clamp(36px,3.7vw,64px);line-height:1.12}
+#pst-experience .hero-last-word{display:block}
+#pst-experience .stats{padding-bottom:52px}
+#pst-experience .events{padding-top:24px}
+}
+@container experience (max-width:1023px){
+#pst-experience .hero-last-word{display:inline}
+#pst-experience .stats{padding-bottom:42px}
+#pst-experience .events{padding-top:32px}
+}
+</style>
+
+
+<script id="experience-stat-count-animation">
+(function(){
+function init(){
+const grid=document.querySelector('#pst-experience .stats');
+if(!grid || grid.dataset.counterReady) return;
+grid.dataset.counterReady='true';
+const items=Array.from(grid.querySelectorAll('.stat strong')).map(el=>{
+const final=el.textContent.trim();
+return {el,final,target:Number(final.replace(/[^0-9]/g,'')),prefix:final.startsWith('')?'':'',suffix:final.endsWith('+')?'+':''};
+});
+if(!items.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+const format=new Intl.NumberFormat('en-US');
+let started=false;
+function start(){
+if(started) return; started=true;
+const duration=1600;
+let begin;
+function tick(now){
+if(begin===undefined) begin=now;
+const progress=Math.min(1,(now-begin)/duration);
+const eased=1-Math.pow(1-progress,3);
+items.forEach(({el,final,target,prefix,suffix})=>{
+el.textContent=progress===1?final:prefix+format.format(Math.min(target,Math.floor(target*eased)))+suffix;
+});
+if(progress<1) requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+}
+if('IntersectionObserver' in window){
+const observer=new IntersectionObserver(entries=>{
+if(entries.some(e=>e.isIntersecting)){observer.disconnect();start();}
+},{threshold:0.2});
+observer.observe(grid);
+}else start();
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init,{once:true}); else init();
+})();
+</script>
+
+
+<style id="experience-stat-white-events-black">
+#pst-experience .stat{background:#fff!important;border:1px solid #0b0b0c!important;color:#0b0b0c!important}
+#pst-experience .stat strong,#pst-experience .stat span{color:#0b0b0c!important;-webkit-text-fill-color:#0b0b0c!important}
+#pst-experience .events{position:relative;isolation:isolate;background:#0a0a0a!important}
+#pst-experience .events::before{content:"";position:absolute;inset:0;background:#0a0a0a!important;box-shadow:0 0 0 100vmax #0a0a0a!important;clip-path:inset(0 -100vmax)!important;z-index:-1;pointer-events:none}
+#pst-experience .events h2,#pst-experience .events h2 em{color:#fff!important;-webkit-text-fill-color:#fff!important}
+</style>
+<style id="experience-mobile-thumbnail-fit">
+/* Keep complete first event thumbnail visible on mobile, without changing frame size. */
+@media (max-width:1023px){
+#pst-experience .event-card:first-of-type .event-media > img{object-fit:contain!important;object-position:center center!important}
+}
+@container experience (max-width:1023px){
+#pst-experience .event-card:first-of-type .event-media > img{object-fit:contain!important;object-position:center center!important}
+}
+</style>
+
+
+<style id="experience-scholarship-desktop-alignment">
+@media (min-width:1024px){
+#pst-experience .pst-scholarship-inner{display:flex;flex-direction:row;align-items:center;justify-content:space-between}
+#pst-experience .pst-scholarship-inner > p{flex:1 1 auto;max-width:none;min-width:0}
+#pst-experience .pst-scholarship-inner > a{flex:0 0 auto;width:auto!important;margin-left:auto;align-self:center}
+}
+@container experience (max-width:1023px){
+#pst-experience .pst-scholarship-inner{flex-direction:column;align-items:stretch}
+#pst-experience .pst-scholarship-inner > a{width:100%!important;margin-left:0;align-self:stretch}
+}
+</style>
+
+
+
+
+
