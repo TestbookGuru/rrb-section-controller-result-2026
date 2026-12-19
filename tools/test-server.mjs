@@ -1,0 +1,12 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const rows=[['Name','Mobile Number','RRB','Result Status','Date/Time',''],['Existing','9000000000','RRB Mumbai','Shortlisted for CBAT','existing timestamp','']];
+const range=(a)=>({getValues:()=>[rows[0].slice()],setValue(v){if(a==='F1')rows[0][5]=v;return this;},setValues(v){rows[0]=v[0].slice();return this;},setBackground(){return this;},setFontColor(){return this;},setFontWeight(){return this;},setNumberFormat(){return this;}});
+const sh={getLastRow:()=>rows.length,getRange:range,setFrozenRows(){},setColumnWidth(){},appendRow(r){rows.push(r);}};
+const lock={waitLock(){},hasLock:()=>true,releaseLock(){}};
+const c=vm.createContext({SpreadsheetApp:{openById(){return {getSheetByName:()=>sh,setSpreadsheetTimeZone(){}}},flush(){}},LockService:{getScriptLock:()=>lock},ContentService:{createTextOutput:t=>({text:t,setMimeType(){return this;}}),MimeType:{JSON:'JSON'}},Date});
+vm.runInContext(fs.readFileSync(new URL('../apps-script/Code.gs',import.meta.url),'utf8'),c);
+vm.runInContext('setup()',c);assert.equal(rows[0][5],'Roll Number');assert.equal(rows[1][5],'');assert.equal(rows[1][0],'Existing');
+const p={name:'Demo Test',mobile:'9876543210',region:'RRB Mumbai',result:'Shortlisted for CBAT',roll:'01234567890123'};
+c.payload=p;assert.equal(JSON.parse(vm.runInContext('doPost({parameter:payload})',c).text).status,'success');assert.equal(rows[2][5],"'01234567890123");assert.equal(rows[2].length,6);
+c.payload={...p,roll:'123'};assert.equal(JSON.parse(vm.runInContext('doPost({parameter:payload})',c).text).status,'error');assert.equal(rows.length,3);
+console.log('PASS: column F migration preserves existing rows; 14-digit roll saved as text; invalid roll rejected.');

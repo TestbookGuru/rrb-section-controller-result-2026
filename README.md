@@ -12,19 +12,19 @@ Destination: https://docs.google.com/spreadsheets/d/1AVxe6vhIQTUWwMuHiDteUL70AT7
 The supplied deployed Apps Script /exec URL is configured in docs/config.js. The lookup and submission payload are tested with a mocked network request, but live receipt is not yet verified. Ensure the spreadsheet has Restricted general access before publishing; preserve the intended named collaborators.
 
 1. As the spreadsheet owner or explicitly authorized named editor, verify that setup has run and the deployment has been authorized in Extensions → Apps Script.
-2. The preconfigured apps-script/Code.gs can be pasted directly into Code.gs if necessary. No Data.gs is needed for the receiver; the browser computes the result and posts only the five requested fields. Run setup and authorize it; this initializes Sheet1 and sets IST.
+2. The preconfigured apps-script/Code.gs can be pasted directly into Code.gs if necessary. No Data.gs is needed for the receiver; the browser computes the result and posts the six requested fields including the 14-digit roll number. Run setup and authorize it; this initializes Sheet1 and sets IST.
 3. Deploy → New deployment → Web app. Execute as yourself; Who has access: Anyone (if permitted). Keep the spreadsheet itself Restricted. Do not enable public sheet access.
 4. The supplied /exec URL is already in docs/config.js. Commit and publish on GitHub Pages.
 5. Test with your own details, verify receipt directly in the private Google Sheet. The browser cannot verify a no-cors receipt, so it reports submission sent rather than saved.
 
-The new script uses server-side timestamps, field validation, a script lock, and formula-injection protection. Since the roll number is intentionally not sent or stored, the server cannot independently validate the client-computed result status. The public endpoint has no strong authentication, CAPTCHA or rate limiting. For high traffic, use a protected backend and anti-spam controls. Keep the sheet private and restrict staff access; set a retention/deletion policy and provide a privacy contact. The included notice must remain visible; do not collect contact information covertly.
+The new script uses server-side timestamps, field validation, a script lock, and formula-injection protection. The 14-digit roll number is saved in column F as text. The server validates its format but does not independently check the client-computed result status. Earlier rows are left unchanged; they cannot be retroactively filled from data not collected. The public endpoint has no strong authentication, CAPTCHA or rate limiting. For high traffic, use a protected backend and anti-spam controls. Keep the sheet private and restrict staff access; set a retention/deletion policy and provide a privacy contact. The included notice must remain visible; do not collect contact information covertly.
 
 ## Data coverage
 931 unique shortlisted rolls in 19 regions: 931 verified directly against the printed counts in 19 distinct regional PDFs, including the newly supplied Mumbai PDF. One duplicated Bhubaneswar PDF was counted only once. Bhopal and Jammu–Srinagar are unavailable until their shortlists are provided. Not found does not mean definitively failed.
 
 The public site uses SHA-256 hashes, not a plain-text roll number list; hashing is not anonymization because rolls may be guessable. Individual scores and final selection are not supplied. Mumbai is now verified against the supplied PDF.
 
-To add or update a region: place all supplied regional PDFs in a local folder, then run `python tools/build_data.py /path/to/all-pdfs` (requires Poppler pdftotext). It verifies region, CEN, printed count and unique roll numbers. Mumbai's hashed reference seed is retained unless a Mumbai PDF is supplied. Commit docs/data.js; if new regions become available, update the REGIONS list in Code.gs and redeploy. Raw PDFs are not included in this public-ready package.
+To add or update a region: place all supplied regional PDFs in a local folder, then run `python tools/build_data.py /path/to/all-pdfs` (requires Poppler pdftotext). It verifies region, CEN, printed count and unique roll numbers. Mumbai's hashed reference seed is retained unless a Mumbai PDF is supplied. Commit docs/data.js; if new regions become available, publish the updated frontend dataset. Raw PDFs are not included in this public-ready package.
 
 ## Embed in WordPress
 After publication, use a Custom HTML block:
