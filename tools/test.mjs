@@ -11,7 +11,7 @@ assert.equal(Object.values(db.boards).filter(Boolean).reduce((sum,b)=>sum+b.coun
 assert.equal(el('board').children.length,21);
 async function lookup(region,roll){el('board').value=region;el('roll').value=roll;el('name').value='Demo Test';el('mobile').value='9876543210';await el('checker').handlers.submit({preventDefault(){}});}
 await lookup('Ahmedabad','11326111176096');assert.equal(el('result').className,'good');
-assert.equal(calls.length,1);assert.deepEqual(Object.keys(calls[0].body).sort(),['mobile','name','region','result','timestamp']);
+assert.equal(calls.length,1);assert.equal(calls[0].url,'https://script.google.com/macros/s/AKfycby1AjKfdBz7fmT7BFjBqNSsU5G7GB8PjG_9xIrfCoYzZN1PtPvoPTHQzGC1SHjzGORF/exec');assert.deepEqual(Object.keys(calls[0].body).sort(),['mobile','name','region','result','timestamp']);
 await lookup('Mumbai','24326112027197');assert.equal(el('result').className,'good');assert.equal(calls.length,2);
 await lookup('Ahmedabad','11326111176097');assert.equal(el('result').className,'warn');assert.equal(calls[2].body.result,'Roll number not found');
 await lookup('Bhopal','11326111176096');assert.equal(el('result').className,'neutral');assert.equal(calls.length,3);

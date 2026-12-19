@@ -8,24 +8,23 @@ CEN 03/2026 · Independent CBT shortlist lookup for CBAT · GitHub Pages + Googl
 4. Open the HTTPS URL. For a local preview, run `python -m http.server 8000 --directory docs` and open http://localhost:8000. No dependency install is needed for the website.
 
 ## Connect Google Sheets
-The existing deployment URL supplied in your reference code is already in docs/config.js. The checker sends form-encoded POST data with exactly: name, mobile, region, result, timestamp. It does not submit the roll number. There is no checkbox; a visible notice explains the collection before the Check Result button.
+Destination: https://docs.google.com/spreadsheets/d/1AVxe6vhIQTUWwMuHiDteUL70AT7hlDvNMVPPaulDdD0/edit?gid=0#gid=0 (Sheet1).
+The supplied deployed Apps Script /exec URL is configured in docs/config.js. The lookup and submission payload are tested with a mocked network request, but live receipt is not yet verified. Ensure the spreadsheet has Restricted general access before publishing; preserve the intended named collaborators.
 
-**Important:** Verify the existing deployment's backend before public launch. Because your original script may require other fields, the included backend is designed to collect exactly the requested five columns. Use it to replace the existing Apps Script code, or deploy a new web app:
-1. Create or open a **private** Google Sheet. Copy the spreadsheet ID between /d/ and /edit in the URL.
-2. Open **Extensions → Apps Script**. Paste apps-script/Code.gs into Code.gs. Create a second script file named Data and paste apps-script/Data.gs.
-3. Set SHEET_ID in Code.gs. Run the setup function once and authorize it. It creates the Result Checks tab with Name, Mobile Number, RRB, Result Status and Date/Time. If a tab already exists with other headers, choose a new tab name. In the sheet's File → Settings, set the timezone to India Standard Time.
-4. **Deploy → Manage deployments → Edit → New version**, or **Deploy → New deployment → Web app**. Execute as yourself, access Anyone if your Workspace policy permits it. Copy the /exec URL.
-5. If the URL changed, update docs/config.js and commit.
-6. Test using YOUR OWN details and roll number. Confirm the five fields appear in your private sheet, and that the mobile number is preserved as text. Never test with other people's real contact details. The web app uses a standard form POST with no-cors because Apps Script redirects; the browser cannot read its receipt, so it only reports submission sent, not saved. Check the actual sheet before launch.
+1. As the spreadsheet owner or explicitly authorized named editor, verify that setup has run and the deployment has been authorized in Extensions → Apps Script.
+2. The preconfigured apps-script/Code.gs can be pasted directly into Code.gs if necessary. No Data.gs is needed for the receiver; the browser computes the result and posts only the five requested fields. Run setup and authorize it; this initializes Sheet1 and sets IST.
+3. Deploy → New deployment → Web app. Execute as yourself; Who has access: Anyone (if permitted). Keep the spreadsheet itself Restricted. Do not enable public sheet access.
+4. The supplied /exec URL is already in docs/config.js. Commit and publish on GitHub Pages.
+5. Test with your own details, verify receipt directly in the private Google Sheet. The browser cannot verify a no-cors receipt, so it reports submission sent rather than saved.
 
 The new script uses server-side timestamps, field validation, a script lock, and formula-injection protection. Since the roll number is intentionally not sent or stored, the server cannot independently validate the client-computed result status. The public endpoint has no strong authentication, CAPTCHA or rate limiting. For high traffic, use a protected backend and anti-spam controls. Keep the sheet private and restrict staff access; set a retention/deletion policy and provide a privacy contact. The included notice must remain visible; do not collect contact information covertly.
 
 ## Data coverage
-931 unique shortlisted rolls in 19 regions: 883 verified directly against the printed counts in 18 distinct regional PDFs; 48 Mumbai rolls from the user's supplied reference code (the article also states 48; Mumbai PDF not attached). One duplicated Bhubaneswar PDF was counted only once. Bhopal and Jammu–Srinagar are unavailable until their shortlists are provided. Not found does not mean definitively failed.
+931 unique shortlisted rolls in 19 regions: 931 verified directly against the printed counts in 19 distinct regional PDFs, including the newly supplied Mumbai PDF. One duplicated Bhubaneswar PDF was counted only once. Bhopal and Jammu–Srinagar are unavailable until their shortlists are provided. Not found does not mean definitively failed.
 
-The public site uses SHA-256 hashes, not a plain-text roll number list; hashing is not anonymization because rolls may be guessable. Individual scores and final selection are not supplied. Mumbai's source is explicitly recorded in the dataset.
+The public site uses SHA-256 hashes, not a plain-text roll number list; hashing is not anonymization because rolls may be guessable. Individual scores and final selection are not supplied. Mumbai is now verified against the supplied PDF.
 
-To add or update a region: place all supplied regional PDFs in a local folder, then run `python tools/build_data.py /path/to/all-pdfs` (requires Poppler pdftotext). It verifies region, CEN, printed count and unique roll numbers. Mumbai's hashed reference seed is retained unless a Mumbai PDF is supplied. Commit docs/data.js and replace Apps Script Data.gs, then redeploy. Raw PDFs are not included in this public-ready package.
+To add or update a region: place all supplied regional PDFs in a local folder, then run `python tools/build_data.py /path/to/all-pdfs` (requires Poppler pdftotext). It verifies region, CEN, printed count and unique roll numbers. Mumbai's hashed reference seed is retained unless a Mumbai PDF is supplied. Commit docs/data.js; if new regions become available, update the REGIONS list in Code.gs and redeploy. Raw PDFs are not included in this public-ready package.
 
 ## Embed in WordPress
 After publication, use a Custom HTML block:
